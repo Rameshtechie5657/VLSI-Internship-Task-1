@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input: reset=0, enable=1, input_a=1, input_b=1",output=1,output=1,PASS,truth_table.csv row T08; independent Python check
+T02,Missing input: input_b blank,Reject row; no output computed,Rejected: missing input_b,PASS,input_validation_log.txt; synthetic negative test
+T03,Constraint violation: input_a=2,Reject row; binary only,Rejected: input_a must be 0 or 1,PASS,input_validation_log.txt; synthetic negative test

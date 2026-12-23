@@ -1,0 +1,5 @@
+Independent Python validation of supplied 16 rows: PASS (16/16)
+T01: output=1 PASS
+T02: Rejected: missing input_b PASS (synthetic negative test)
+T03: Rejected: input_a must be 0 or 1 PASS (synthetic negative test)
+Verilog simulator was not available in the authoring environment; HDL testbench is supplied but not executed.
